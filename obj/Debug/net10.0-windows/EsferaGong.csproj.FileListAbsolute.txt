@@ -1,0 +1,14 @@
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\obj\Debug\net10.0-windows\EsferaGong.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\obj\Debug\net10.0-windows\EsferaGong.AssemblyInfoInputs.cache
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\obj\Debug\net10.0-windows\EsferaGong.AssemblyInfo.cs
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\obj\Debug\net10.0-windows\EsferaGong.csproj.CoreCompileInputs.cache
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\bin\Debug\net10.0-windows\EsferaGong.exe
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\bin\Debug\net10.0-windows\EsferaGong.deps.json
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\bin\Debug\net10.0-windows\EsferaGong.runtimeconfig.json
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\bin\Debug\net10.0-windows\EsferaGong.dll
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\bin\Debug\net10.0-windows\EsferaGong.pdb
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\obj\Debug\net10.0-windows\EsferaGong.dll
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\obj\Debug\net10.0-windows\refint\EsferaGong.dll
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\obj\Debug\net10.0-windows\EsferaGong.pdb
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\obj\Debug\net10.0-windows\EsferaGong.genruntimeconfig.cache
+C:\Users\Felix\Documents\ProyectosVisualCode\Graficas2Dy3D\ProyectoGraficas2\EsferaGong\obj\Debug\net10.0-windows\ref\EsferaGong.dll
